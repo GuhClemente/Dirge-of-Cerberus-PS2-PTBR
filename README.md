@@ -16,6 +16,27 @@
 
 > **O jogo não vem junto.** Você precisa da sua própria cópia: versão americana (USA), `SLUS-21419`, sem modificação. Guarde o seu original.
 
+## Qual versão do jogo usar
+
+| | |
+|---|---|
+| **Console** | PlayStation 2 |
+| **Versão** | **Americana (USA)**, NTSC. A europeia e a japonesa não servem |
+| **Número de série** | `SLUS-21419` |
+| **Formato** | `.iso`, com 4.037.083.136 bytes |
+| **MD5** | `d6c91ef6da2c0faa9e4d2da3e077d050` |
+| **SHA-1** | `c8309339e4a7dc8f3d30ba601e78bc532fcf628b` |
+
+**Como conferir no Windows:** abra o PowerShell pelo menu Iniciar, troque o caminho pelo da sua ISO e aperte Enter.
+
+```powershell
+Get-FileHash -Algorithm MD5 -LiteralPath "C:\Jogos\jogo.iso"
+```
+
+Compare com o MD5 da tabela. Letras maiúsculas ou minúsculas não fazem diferença. Para ver o SHA-1, troque `MD5` por `SHA1`. Basta conferir um dos dois.
+
+**Não bateu?** É outra versão do jogo ou uma cópia já modificada, e o patch pode dar erro. Se o seu jogo estiver em `.chd`, `.cso` ou `.zip`, transforme de volta em `.iso` antes de conferir.
+
 | ![](imagens/tela1.png) | ![](imagens/tela2.png) | ![](imagens/tela3.png) |
 |---|---|---|
 
@@ -35,10 +56,11 @@ O menu da tela de título e alguns textos que são imagem continuam em inglês. 
 3. Em **Original file**, escolha a cópia. Em **XDelta patch**, escolha o arquivo `.xdelta`.
 4. Clique em **Apply patch**.
 
-| ISO | MD5 |
+Para conferir se deu certo, a ISO em português fica com estes códigos:
+
+| MD5 | SHA-1 |
 |---|---|
-| Original americana | `d6c91ef6da2c0faa9e4d2da3e077d050` |
-| Em português | `2dd38148da1e8360291187826ca90052` |
+| `2dd38148da1e8360291187826ca90052` | `20def1a3487e943bfdba6cc995af1c032113a57f` |
 
 ## O que já foi testado
 
